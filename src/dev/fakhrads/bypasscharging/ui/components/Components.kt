@@ -836,7 +836,6 @@ fun FloatingNavToolbar(
                         checkedContainerColor = colors.primary,
                         checkedContentColor = colors.onPrimary
                     ),
-                    shapes = ToggleButtonDefaults.shapes(),
                     modifier = Modifier.height(56.dp)
                 ) {
                     Row(
